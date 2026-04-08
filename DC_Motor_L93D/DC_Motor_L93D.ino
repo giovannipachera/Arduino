@@ -3,9 +3,9 @@ const int IN1 = 3;
 const int IN2 = 4;
 
 void setup() {
-  pinMode(EN1, OUTPUT);
-  pinMode(IN1, OUTPUT);
-  pinMode(IN2, OUTPUT);
+  pinMode(EN1, OUTPUT); // velocità
+  pinMode(IN1, OUTPUT); // direzione
+  pinMode(IN2, OUTPUT); // direzione
 }
 
 void avanti(int velocita) {
