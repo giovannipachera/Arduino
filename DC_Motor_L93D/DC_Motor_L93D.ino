@@ -25,12 +25,6 @@ void stopMotore() {
 }
 
 void loop() {
-  avanti(180);
-  delay(2000);
+  avanti(200);
   stopMotore();
-  delay(500);
-  indietro(180);
-  delay(2000);
-  stopMotore();
-  delay(500);
 }
